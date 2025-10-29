@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="SYO">
+        <h1>What's Your Order Maam's/ Sir's?</h1>
+    </div>
+
+    <input type="text" placeholder="select a food:" id="txt_food">
+    <button onclick="idendify()">GORA</button>
+    <h1 id="Foods"></h1>
+    <h2 id="f1"></h2>
+    <h2 id="f2"></h2>
+    <h2 id="f3"></h2>
+    <h2 id="f4"></h2>
+
+    <script>
+        function idendify(){
+            let food = document.getElementById("txt_food").value;
+
+            switch(food){
+                case "Food1":
+                    document.getElementById("Foods").innerText= "Food1"
+                    document.getElementById("f1").innerText= "Fruit Salad"
+                    document.getElementById("f2").innerText= "Spaghetti"
+                    document.getElementById("f3").innerText= "Lumpia"
+                    document.getElementById("f4").innerText= "Coke"
+                break;
+
+                case "Food2":
+                    document.getElementById("Foods").innerText= "Food2"
+                    document.getElementById("f1").innerText= "Fries"
+                    document.getElementById("f2").innerText= "Bread"
+                    document.getElementById("f3").innerText= "Cookies"
+                    document.getElementById("f4").innerText= "Royal"
+                break;
+
+                case "Food3":
+                    document.getElementById("Foods").innerText= "Food3"
+                    document.getElementById("f1").innerText= "Cake"
+                    document.getElementById("f2").innerText= "Macaroni"
+                    document.getElementById("f3").innerText= "Burger"
+                    document.getElementById("f4").innerText= "Coke float"
+                break;
+            }
+        }
+    </script>
+</body>
+</html>
